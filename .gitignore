@@ -1,0 +1,34 @@
+# Personal data
+options.txt
+versions/
+texturepacks/
+stats/
+saves/
+mods/
+resources/
+logs/
+config/
+
+# Game files
+client.jar
+resources/*
+assets/indexes/*
+!assets/indexes/.gitkeep
+assets/objects/*
+!assets/objects/.gitkeep
+
+# Game libraries
+babric_libs/*
+babric_libs/bin/*
+!babric_libs/bin/
+!babric_libs/.gitkeep
+!babric_libs/bin/.gitkeep
+
+libs/*
+libs/bin/*
+!libs/bin/
+!libs/.gitkeep
+!libs/bin/.gitkeep
+
+# Misc
+.fabric/

@@ -1,0 +1,2 @@
+CP=$(find babric_libs -name '*.jar' -type f | xargs | tr ' ' ';')
+java.exe -Xms1400M -Xmx1400M -XX:+UseG1GC -XX:MaxGCPauseMillis=100 -XX:+ParallelRefProcEnabled -XX:+AlwaysPreTouch -XX:+DisableExplicitGC -Dhttp.proxyHost=betacraft.uk -DFabricMcEmu=net.minecraft.client.main.Main -Dhttp.proxyPort=11705 -Djava.library.path=`pwd`/babric_libs/bin -cp "$CP;client.jar" net.fabricmc.loader.impl.launch.knot.KnotClient artem --gameDir `pwd` --assetsDir `pwd`/assets

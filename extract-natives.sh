@@ -1,0 +1,1 @@
+find -type f | grep natives-windows | sed -e 's/^/unzip /g' -e 's/$/ *.dll -d bin/g'
